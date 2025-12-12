@@ -1,0 +1,55 @@
+# Arduino
+*.hex
+*.elf
+*.bin
+*.eep
+*.lss
+*.sym
+*.map
+*.srec
+*.su
+*.d
+*.o
+*.elf
+*.a
+*.ar
+*.dylib
+*.so
+*.so.*
+*.app
+*.ihex
+*.lst
+*.cc
+*.cpp
+*.cxx
+*.hpp
+*.hxx
+*.s
+*.S
+*.ii
+*.s.o
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Build directories
+build/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arduino IDE
+*.prefs
+*.bak
+*.swp
+*~
+
+# Temporary files
+*.tmp
+*.log
+
