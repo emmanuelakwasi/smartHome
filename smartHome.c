@@ -506,7 +506,7 @@ void setup() {
 
   if (WiFi.status() == WL_CONNECTED) {
     Serial.println("");
-    Serial.print("Connected to ");
+    Serial.print("Connected to ... ");
     Serial.println(ssid);
     Serial.print("IP address: ");
     Serial.println(WiFi.localIP());
@@ -524,7 +524,7 @@ void setup() {
     lcd.setCursor(0, 1);
     lcd.print("               ");
     lcd.setCursor(0, 1);
-    lcd.print("Wifi failed!");
+    lcd.print("Wifi Failed!");
   }
 }
 
